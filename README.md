@@ -70,3 +70,10 @@ Descarga siempre la última versión desde la sección de [**Releases**](https:/
 Nodes es un proyecto independiente. Si te resulta útil para estudiar o trabajar y quieres apoyar su desarrollo:
 
 [![Apoyar en Ko-fi](https://img.shields.io/badge/Invítame%20a%20un%20café%20en-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/pablo86498)
+
+---
+
+## 🔒 Política de privacidad
+
+- **Versión web oficial (Google Play):** https://pablo3314.github.io/nodes-feedback/privacy-policy.html
+- **Documento en el repositorio:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md)
